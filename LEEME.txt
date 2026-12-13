@@ -1,0 +1,8 @@
+Compilar el APK (sin instalar nada):
+1. Crea un repositorio en GitHub y sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github).
+2. Pestaña "Actions" > "Build APK" > Run workflow (tambien corre solo al subir).
+3. Al terminar (~5 min) descarga el artefacto "aventura-del-mapache-apk" -> app-debug.apk.
+4. Pasalo al celular e instalalo (permite "origenes desconocidos").
+
+Local: npm install; npx cap add android; npx cap sync; abre /android en Android Studio.
+La orientacion horizontal se fuerza en el workflow; quita ese sed si prefieres vertical.
